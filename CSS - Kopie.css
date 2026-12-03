@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#container {
+    position: relative;
+    margin-top: 5px;
+    width: 700px;
+    height: 700px;
+    border: 5px solid purple;
+}
+#button4 {
+    padding: 30px 30px;
+    font-size: 15pt;
+    background-color: black;
+    color: white;
+    border: 10%;
+    border-color: blueviolet;
+    border-radius: 20px;
+    cursor: pointer;
+    justify-content: center;
+    position: fixed;
+    left: 76%;
+    top: 50%;
+}
+
+#spieler {
+    position: absolute;
+    height: 70px;
+    left: 50%;
+    bottom: 5%;
+    transform: translateX(-50%);
+}
+
+.controls {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+#gegner2 {
+    position: absolute;
+    height: 60px;
+    left: 10%;
+    top: 2%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner3 {
+    position: absolute;
+    height: 60px;
+    left: 25%;
+    top: 2%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner4 {
+    position: absolute;
+    height: 60px;
+    left: 40%;
+    top: 2%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner5 {
+    position: absolute;
+    height: 60px;
+    left: 55%;
+    top: 2%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner6 {
+    position: absolute;
+    height: 60px;
+    left: 70%;
+    top: 2%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner7 {
+    position: absolute;
+    height: 60px;
+    left: 85%;
+    top: 2%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner8 {
+    position: absolute;
+    height: 60px;
+    left: 10%;
+    top: 20%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner9 {
+    position: absolute;
+    height: 60px;
+    left: 25%;
+    top: 20%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner10 {
+    position: absolute;
+    height: 60px;
+    left: 40%;
+    top: 20%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner11 {
+    position: absolute;
+    height: 60px;
+    left: 55%;
+    top: 20%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner12 {
+    position: absolute;
+    height: 60px;
+    left: 70%;
+    top: 20%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
+
+#gegner13 {
+    position: absolute;
+    height: 60px;
+    left: 85%;
+    top: 20%;
+    transform: translateX(-50%);
+    transform: rotate(180deg);
+}
