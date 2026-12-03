@@ -263,7 +263,7 @@ $(document).ready(function () {
 
 
     setTimeout(function () {
-      window.location.href = "file:///C:/Users/mr277/OneDrive/Desktop/SCRIPT/Jquery/Projekt/Startseite.html";
+      window.location.href = "index.html";
     }, 1000);
   }
 
